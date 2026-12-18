@@ -586,20 +586,267 @@ using namespace std;
 
 //sum of two numbers using function
 
-        int sum(int a, int b) {
-            return a + b;
-        }
+        // int sum(int a, int b) {
+        //     return a + b;
+        // }
 
-        int main() {
-            int num1; 
-            int num2;
-            cout << "Enter 1st number: ";
-            cin >> num1;
-            cout << "Enter 2nd number: ";
-            cin >> num2;
+        // int main() {
+        //     int num1; 
+        //     int num2;
+        //     cout << "Enter 1st number: ";
+        //     cin >> num1;
+        //     cout << "Enter 2nd number: ";
+        //     cin >> num2;
 
-            int result = sum(num1, num2);
-            cout << "The sum of " << num1 << " and " << num2 << " is: " << result << endl;
+        //     int result = sum(num1, num2);
+        //     cout << "The sum of " << num1 << " and " << num2 << " is: " << result << endl;
 
-            return 0;
-        }
+        //     return 0;
+        // }
+
+//factorial of a number using function
+        // int factorial(int n) {
+        //     if(n == 0) {
+        //         return 1;
+        //     } else {
+        //         return n * factorial(n-1);
+        //     }
+        // }
+
+        // int main() {
+        //     int num;
+        //     cout << "Enter a number: ";
+        //     cin >> num;
+
+        //     int result = factorial(num);
+        //     cout << "The factorial of " << num << " is: " << result << endl;
+
+        //     return 0;
+        // }
+
+//calculate sum of digits of a number using function
+
+        // int sumOfDigits(int n) {
+        //     int sum = 0;
+        //     while(n > 0) {
+        //         sum += n % 10;
+        //         n /= 10;
+        //     }
+        //     return sum;
+        // }
+
+        // int main() {
+        //     int num;
+        //     cout << "Enter a number: ";
+        //     cin >> num;
+
+        //     int result = sumOfDigits(num);
+        //     cout << "The sum of digits of " << num << " is: " << result << endl;
+
+        //     return 0;
+        // }
+
+//calculace ncr binomial coefficient using function
+
+        // int factorial(int n) {
+        //     if(n == 0) {
+        //         return 1;
+        //     } else {
+        //         return n * factorial(n-1);
+        //     }
+        // }
+
+        // int nCr(int n, int r) {
+        //     return factorial(n) / (factorial(r) * factorial(n - r));
+        // }
+
+        // int main() {
+        //     int n, r;
+        //     cout << "Enter n: ";
+        //     cin >> n;
+        //     cout << "Enter r: ";
+        //     cin >> r;
+
+        //     int result = nCr(n, r);
+        //     cout << "The value of " << n << "C" << r << " is: " << result << endl;
+
+        //     return 0;
+        // }
+
+//check if a number is prime using function
+
+        // bool isPrime(int n) {
+        //     if(n <= 1) {
+        //         return false;
+        //     }
+        //     for(int i = 2; i <= n / 2; i++) {
+        //         if(n % i == 0) {
+        //             return false;
+        //         }
+        //     }
+        //     return true;
+        // }
+
+        // int main() {
+        //     int num;
+        //     cout << "Enter a number: ";
+        //     cin >> num;
+
+        //     if(isPrime(num)) {
+        //         cout << num << " is a prime number." << endl;
+        //     } else {
+        //         cout << num << " is not a prime number." << endl;
+        //     }
+
+        //     return 0;
+        // }
+
+//print all prime numbers up to n using function
+
+        // bool isPrime(int n) {
+        //     if(n <= 1) {
+        //         return false;
+        //     }
+        //     for(int i = 2; i <= n / 2; i++) {
+        //         if(n % i == 0) {
+        //             return false;
+        //         }
+        //     }
+        //     return true;
+        // }
+
+        // void printPrimesUpToN(int n) {
+        //     cout << "Prime numbers up to " << n << ": ";
+        //     for(int i = 2; i <= n; i++) {
+        //         if(isPrime(i)) {
+        //             cout << i << " ";
+        //         }
+        //     }
+        //     cout << endl;
+        // }
+
+        // int main() {
+        //     int num;
+        //     cout << "Enter a number: ";
+        //     cin >> num;
+
+        //     printPrimesUpToN(num);
+
+        //     return 0;
+        // }
+
+//fibonacci series using function
+
+        // void printFibonacci(int n) {
+        //     int a = 0, b = 1;
+        //     cout << "Fibonacci series up to " << n << ": ";
+        //     for(int i = 0; i < n; i++) {
+        //         cout << a << " ";
+        //         int next = a + b;
+        //         a = b;
+        //         b = next;
+        //     }
+        //     cout << endl;
+        // }
+
+        // int main() {
+        //     int num;
+        //     cout << "Enter the number of terms: ";
+        //     cin >> num;
+
+        //     printFibonacci(num);
+
+        //     return 0;
+        // }
+
+//fibonacci series using recursion
+
+        // int fibonacci(int n) {
+        //     if(n <= 1) {
+        //         return n;
+        //     }
+        //     return fibonacci(n - 1) + fibonacci(n - 2);
+        // }
+
+        // int main() {
+        //     int num;
+        //     cout << "Enter the number of terms: ";
+        //     cin >> num;
+
+        //     cout << "Fibonacci series up to " << num << ": ";
+        //     for(int i = 0; i < num; i++) {
+        //         cout << fibonacci(i) << " ";
+        //     }
+        //     cout << endl;
+
+        //     return 0;
+        // }
+
+//decimal to binary conversion using function
+
+        //   int decimalToBinary(int n){
+        //    int answer = 0;
+        //    int power = 1; // This will represent the current power of 10 (1, 10, 100, ...)
+        //     while(n > 0) {
+        //         int remainder = n % 2;
+        //         answer += remainder * power;
+        //         n /= 2;
+        //         power *= 10; // Move to the next power of 10
+        //     }
+        //     cout << "The binary representation is: " << answer << endl;
+        //     return answer;
+
+        //  }
+           
+        //   int main() {
+        //     int num;
+        //     cout << "Enter a decimal number: ";
+        //     cin >> num;
+
+        //     decimalToBinary(num);
+
+        //     return 0;
+        // }
+
+//binary to decimal conversion using function
+
+        // int binaryToDecimal(int n) {
+        //     int decimalValue = 0;
+        //     int base = 1; // 2^0
+
+        //     while (n > 0) {
+        //         int lastDigit = n % 10;
+        //         n /= 10;
+        //         decimalValue += lastDigit * base;
+        //         base *= 2; // Move to the next power of 2
+        //     }
+
+        //     cout << "The decimal representation is: " << decimalValue << endl;
+        //     return decimalValue;
+        // }
+
+        // int main() {
+        //     int num;
+        //     cout << "Enter a binary number: ";
+        //     cin >> num;
+
+        //     binaryToDecimal(num);
+
+        //     return 0;
+        // }
+
+//to print bitwise operators
+
+        // int main() {
+        //     int a, b;
+        //     cout << "Enter two integers: ";
+        //     cin >> a >> b;
+
+        //     cout << "Bitwise AND (a & b): " << (a & b) << endl;
+        //     cout << "Bitwise OR (a | b): " << (a | b) << endl;
+        //     cout << "Bitwise XOR (a ^ b): " << (a ^ b) << endl;
+        //     cout << "Bitwise NOT (~a): " << (~a) << endl;
+        //     cout << "Bitwise NOT (~b): " << (~b) << endl;
+
+        //     return 0;
+        // }
