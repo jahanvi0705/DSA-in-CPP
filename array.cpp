@@ -279,8 +279,118 @@ using namespace std;
         //  }
 
 
+//product of all numbers in an array
+      
+          
+        //    int arrayProduct(const int arr[], int size) {
+        //     // Optional: Return 0 if the array is empty
+        //   if (size <= 0) return 0;
 
+        //         int product = 1;
+        //        for (int i = 0; i < size; i++) {
+        //         product *= arr[i];
+        //    }
+        //     return product;
+        //     }
 
-
-
+        // int main() {
+        //  int numbers[] = {2, 3, 4, 5};
     
+        // int size = sizeof(numbers) / sizeof(numbers[0]);
+
+        // cout << "the product of all elements is: "<< arrayProduct(numbers, size) << endl; // Output: 120
+        //   return 0;
+        //   }
+
+
+//swap max and min number in an array
+
+        //    void swapMinMax(int arr[], int size) {
+        //    if (size <= 1) return;// Nothing to swap if the array has 0 or 1 elements
+
+        //   int minIndex = 0;
+        //   int maxIndex = 0;
+
+        //     for (int i = 1; i < size; i++) {
+        //    if (arr[i] < arr[minIndex]) {
+        //     minIndex = i;
+        //     }
+        //     if (arr[i] > arr[maxIndex]) {
+        //     maxIndex = i;
+        //   }
+        //  }
+        //    swap(arr[minIndex], arr[maxIndex]);
+        // }
+
+        //  int main() {
+        //  int numbers[] = {10, 4, 25, 2, 18};
+        //  int size = sizeof(numbers) / sizeof(numbers[0]);
+
+        //  swapMinMax(numbers, size);
+
+        //   for (int i = 0; i < size; i++) {
+        //   cout << numbers[i] << " "; // Output: 10 4 2 25 18 (25 and 2 are swapped)
+        //    }
+        //     return 0;
+        //    }
+
+
+//to print all unique values in an array
+
+        //  void printUnique(const int arr[], int size) {
+        //   for (int i = 0; i < size; i++) {
+        //    int count = 0;
+
+        //  // Count how many times arr[i] appears in the array
+        //  for (int j = 0; j < size; j++) {
+        //     if (arr[i] == arr[j]) {
+        //         count++;
+        //     }
+        // }
+
+        //  // Print the element only if it appears exactly once
+        //  if (count == 1) {
+        //     cout << arr[i] << " ";
+        // }
+        // }
+        //  cout << endl;
+        //  }
+
+        //  int main() {
+        // int numbers[] = {4, 2, 7, 2, 4, 9, 1};
+        // int size = sizeof(numbers) / sizeof(numbers[0]);
+
+        //  printUnique(numbers, size); // Output: 7 9 1
+        //   return 0;
+        // }
+
+//print intersection of two arrays
+   
+     
+        //  void printIntersection(const int arr1[], int size1, int arr2[], int size2) {//arr1 is marked const because the function only reads from it.
+        //                                                                           // arr2 cannot be marked const because the function overwrites matched values with INT_MIN.
+        //  for (int i = 0; i < size1; i++) {
+        //  for (int j = 0; j < size2; j++) {
+        //     // Check if elements match
+        //     if (arr1[i] == arr2[j]) {
+        //         cout << arr1[i] << " ";
+                
+        //         // Mark the matched element in arr2 as visited so it is not matched again
+        //         arr2[j] = INT_MIN; 
+        //         break; // it moves to the next element in arr1
+        //     }
+        //   }
+        //   }
+        //   cout << endl;
+        //   }
+
+        //     int main() {
+        //     int arr1[] = {1, 2, 2, 3, 4};
+        //    int arr2[] = {2, 2, 4, 6};
+
+        //    int size1 = sizeof(arr1) / sizeof(arr1[0]);
+        //    int size2 = sizeof(arr2) / sizeof(arr2[0]);
+
+        //    printIntersection(arr1, size1, arr2, size2); // Output: 2 2 4
+        //     return 0;
+        //     }
