@@ -427,3 +427,29 @@ using namespace std;
         //  cout<<vec.capacity()<<endl;
         //  return 0;
         //  }
+
+
+//to print single number from a vector(using bitwise operator)(leetcode 136)
+
+        //   class Solution {
+        //    public:
+        //    int singleNumber(vector<int>& nums) {
+        //  int ans = 0;
+        //   for (int val : nums) {
+        //     ans = ans ^ val;
+        //  }
+        //   return ans;
+        //   }
+        // };
+
+        //  int main() {
+        //   vector<int> nums = {4, 1, 2, 1, 2};
+
+        //  // Create an object of the Solution class and call the function
+        //  Solution sol;
+        //    int result = sol.singleNumber(nums);
+
+        //  cout << "The single number is: " << result << endl;
+
+        //  return 0;
+        // }
