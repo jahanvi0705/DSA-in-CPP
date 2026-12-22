@@ -1,5 +1,6 @@
 #include<iostream>
 #include<climits>
+#include<vector>
 using namespace std;
 
 // int main(){
@@ -394,3 +395,35 @@ using namespace std;
         //    printIntersection(arr1, size1, arr2, size2); // Output: 2 2 4
         //     return 0;
         //     }
+
+        
+//basics of vector
+     
+      /*vector<int>vec -> empty vector
+        vector<int>vec={1,2,3} --> value declared vector
+        vector<int>vec(3,0) -->(size of vector,value at every index)
+
+        vector functions:
+
+        ◈ vec.size() -->returns the size of vector
+        ◈ vec.push_back() --> pushes the element at the end of vector
+        ◈ vec.pop_back() --> deletes the element in the last
+        ◈ vec.front() --> prints the starting/front value of the vector
+        ◈ vec.back() --> returns the last value of the vector
+        ◈ vec.at() --> accessing a value on a particular index
+        
+        */
+
+//code
+        //  int main(){
+        //  vector<int>vec;
+
+        //  vec.push_back(0);
+        //  vec.push_back(1);
+        //   vec.push_back(2);
+        //  vec.push_back(3);
+
+        //  cout<<vec.size()<<endl;
+        //  cout<<vec.capacity()<<endl;
+        //  return 0;
+        //  }
