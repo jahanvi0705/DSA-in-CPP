@@ -1,6 +1,7 @@
 #include<iostream>
-#include<climits>
-#include<vector>
+#include<climits> //for INT_MAX and INT_MIN
+#include<vector> // for vectors
+#include<utility> // for swap
 using namespace std;
 
 // int main(){
@@ -453,3 +454,142 @@ using namespace std;
 
         //  return 0;
         // }
+
+
+//linear search on vector 
+
+        //  class Solution {
+        //  public:
+        //   int linearSearch(vector<int>& nums, int target) {
+        //  for (int i = 0; i < nums.size(); i++) {
+        //     if (nums[i] == target) {
+        //         return i; 
+        //     }
+        //   }
+        // return -1; // Target not found in the vector
+        // }
+        //  };
+
+        //  int main() {
+        //   vector<int> nums = {10, 25, 30, 45, 50};
+        //  int target = 30;
+
+        // Solution sol;
+        //  int index = sol.linearSearch(nums, target);
+
+        //  if (index != -1) {
+        //   cout << "Element " << target << " found at index: " << index << endl;
+        //  } else {
+        //  cout << "Element " << target << " not found in the vector." << endl;
+        //   }
+
+        //  return 0;
+        //  }
+ 
+
+//reverse code on vector in function
+
+        //  class Solution {
+        //  public:
+        //  void reverseVector(vector<int>& nums) {
+        //  int start = 0;
+        //  int end = nums.size() - 1;
+
+        //  while (start < end) {
+        //     swap(nums[start], nums[end]);
+        //     start++;
+        //     end--;
+        //  }
+        //  }
+        //   };
+
+        // int main() {
+        //    vector<int> nums = {10, 20, 30, 40, 50};
+
+        //  Solution sol;
+        //  sol.reverseVector(nums);
+
+        //  cout << "Reversed vector: ";
+        //  for (int val : nums) {
+        //  cout << val << " ";
+        //    }
+        //  cout << endl;
+
+        //   return 0;
+        //  }
+
+//printing subarray (3 nested loops --> start, end, index value)(subarray= n*(n+1)/2)
+
+        //  int main(){
+        //  int n = 7;
+        //  int arr[]={45,65,34,78,23,65,89};
+
+        //  for(int st=0;st<n;st++){
+        //         for(int end=st;end<n;end++){
+        //                 for(int i=st;i<=end;i++){
+        //                         cout<<arr[i];
+        //                 }
+        //                 cout<<" ";
+        //         }
+        //         cout<<endl;
+        //  }
+        //  return 0;
+        // }
+
+//maximum subarray sum
+
+  //brute force approach
+     
+        // int main(){
+        //         int n = 5;
+        //         int arr[]={1,2,3,4,5};
+        //         int maxSum = INT_MIN;
+
+        // for(int st=0;st<n;st++){
+        //         int currSum =0 ;
+        //         for(int end=st;end<n;end++){
+        //                 currSum += arr[end];
+        //                 maxSum= max(currSum,maxSum);
+        //         }
+        // }
+        // cout<<"max subarray sum = "<<maxSum<<endl;
+        // return 0;
+        // }
+
+  //optimal approach(kadane's algorithm)(leetcode 53)
+    
+        //   class solution{
+        //         public:
+
+        //         int maxSubarray(vector<int>&nums){
+        //                 int currSum =0;
+        //                 int maxSum = INT_MIN;
+
+        //                 for(int val:nums){
+        //                         currSum += val;
+        //                         maxSum = max(currSum,maxSum);
+
+        //                         if(currSum<0){
+        //                                 currSum=0;
+        //                         }
+        //                 }
+        //                 return maxSum;
+        //         }
+        //         };
+
+        //         int main(){
+
+        //                 vector<int>nums = {45,32,-45,-22,-89,90,45};
+
+        //                 solution max;
+        //                int sum = max.maxSubarray(nums);
+
+        //                cout<<"the maximum subarray sum is: "<<sum<<endl;
+
+        //                return 0;
+
+
+
+        //         }
+       
+              
