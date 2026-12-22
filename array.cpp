@@ -2,6 +2,7 @@
 #include<climits> //for INT_MAX and INT_MIN
 #include<vector> // for vectors
 #include<utility> // for swap
+#include<algorithm> //for sort keyword
 using namespace std;
 
 // int main(){
@@ -587,9 +588,199 @@ using namespace std;
         //                cout<<"the maximum subarray sum is: "<<sum<<endl;
 
         //                return 0;
-
-
-
-        //         }
+        //       }
        
-              
+//Pair sum
+  
+       //brute force method
+         
+        //  vector<int>pairSum(vector<int>nums,int target){
+        //         vector<int>ans;
+        //         int n= nums.size();
+
+        //         for(int i = 0; i<n; i++){
+        //                 for(int j= i+1;j<n;j++){
+        //                         if(nums[i]+nums[j]==target){
+        //                                 ans.push_back(i);
+        //                                 ans.push_back(j);
+        //                                 return ans;
+        //                         }
+        //                 }
+        //         }
+        //         return ans;
+        //  }
+
+        //  int main(){
+        //         vector<int>nums = {1,2,3,4,5,11,15};
+        //         int target =9;
+
+        //         vector<int>ans =pairSum(nums,target);
+        //         cout<<ans[0]<<","<<ans[1]<<endl;
+        //         return 0;// output 3,4(index)
+        //  }
+
+        //optimal approach(2 pointer)
+
+        //   vector<int>pairSum(vector<int>nums, int target){
+        //         vector<int>ans;
+        //         int n=nums.size();
+
+        //         int i=0;
+        //         int j=n-1;
+
+        //         while(i<j){
+        //                 int pairSum = nums[i]+nums[j];
+        //                 if(pairSum>target){
+        //                         j--;
+        //                 }
+        //                 else if(pairSum<target){
+        //                         i++;
+        //                 }
+        //                 else{
+        //                         ans.push_back(i);
+        //                         ans.push_back(j);
+        //                         return ans;
+        //                 }
+        //         }
+        //         return ans;
+        //   }
+
+        //   int main(){
+
+        //         vector<int>nums= {1,3,4,5,6,7,12,15};
+        //         int target = 10;
+
+        //         vector<int>ans= pairSum(nums,target);
+
+        //         cout<<ans[0]<<","<<ans[1]<<endl;
+        //         return 0;
+        //   }
+
+//Majority element(the element that appears mor than [n/2] times (floor[n/2]--> 9/2= 4.5 = 4))
+
+   //brute force(calculate frequency of all elements and then compare)
+     
+        //       class solution{
+        //         public:
+        //         int majorityElement(vector<int>nums){
+        //                 int n = nums.size();
+
+        //                 for(int val:nums){
+        //                         int freq =0;
+
+        //                         for(int el:nums){
+        //                                 if(el==val){
+        //                                         freq++;
+        //                                 }
+        //                         }
+        //                         if(freq>n/2){
+        //                                 return val;
+        //                         }
+        //                 }
+        //                 return -1;
+        //         }
+        //       };
+
+        //            int main() {
+        //           vector<int> nums = {2, 2, 1, 1, 1, 2, 2};
+
+        //            solution sol;
+        //          int result = sol.majorityElement(nums);
+
+        //          cout << "The majority element is: " << result << endl;
+
+        //         return 0;
+        //         }
+
+//optimal method(sort all elements so if any element freq greater than n/2 we dont need to check the other elements)
+
+        //     class solution{
+        //       public:
+
+        //   int majorityElement(vector<int>nums){
+        //         int n= nums.size();
+
+        //         sort(nums.begin(),nums.end());
+
+        //         int freq=1;
+        //         int ans= nums[0];
+
+        //         for(int i=1;i<n;i++){
+        //                 if(nums[i]==nums[i-1]){
+        //                         freq++;
+        //                 }
+        //                 else{
+        //                         freq=1;
+        //                         ans= nums[i];
+        //                 }
+        //                 if(freq>n/2){
+        //                         return ans;
+        //                 }
+        //         }
+
+        //               return ans;
+        //  }
+        //  };
+    
+        //      int main() {
+        //    vector<int> nums = {2, 2, 1, 1, 1, 2, 2};
+
+        //    solution sol; 
+        //    int result = sol.majorityElement(nums);
+
+        //   cout << "The majority element is: " << result << endl;
+
+        //        return 0;
+        //       }
+         
+
+//Moore's voting algorithm
+  
+        //    class Solution {
+        //    public:
+        //      int majorityElement(vector<int>& nums) {
+        //      int n = nums.size(); // Defined n so n/2 works in the check below
+        //   int freq = 0;
+        //  int ans = 0;
+
+        //  // Step 1: Find the candidate for majority element
+        //  for (int i = 0; i < n; i++) {
+        //     if (freq == 0) { // Fixed: '==' for comparison instead of '='
+        //         ans = nums[i];
+        //     }
+        //     if (ans == nums[i]) {
+        //         freq++;
+        //     } else {
+        //         freq--;
+        //     }
+        //  }
+
+        //  // Step 2: Verify that the candidate actually appears more than n/2 times
+        //   int count = 0;
+        //   for (int val : nums) {
+        //     if (val == ans) {
+        //         count++; 
+        //     }
+        //   }
+
+        //  if (count > n / 2) {
+        //     return ans;
+        //  } else {
+        //      return -1;
+        //  }
+        //   }
+        //  }; 
+        //     int main() {
+        //   vector<int> nums = {2, 2, 1, 1, 1, 2, 2};
+
+        //     Solution sol;
+        //  int result = sol.majorityElement(nums);
+
+        //     if (result != -1) {
+        //  cout << "The majority element is: " << result << endl;
+        //  } else {
+        //  cout << "No majority element found." << endl;
+        //  }
+
+        //  return 0;
+        //   }
