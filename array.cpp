@@ -745,7 +745,7 @@ using namespace std;
 
         //  // Step 1: Find the candidate for majority element
         //  for (int i = 0; i < n; i++) {
-        //     if (freq == 0) { // Fixed: '==' for comparison instead of '='
+        //     if (freq == 0) {
         //         ans = nums[i];
         //     }
         //     if (ans == nums[i]) {
@@ -783,4 +783,103 @@ using namespace std;
         //  }
 
         //  return 0;
+        //   }
+
+
+//Power exponential problem
+//pow(x,n)
+
+//using basic maths rule(n=odd--> move to ans, n=even--> x^n= (x^2)^n/2)
+
+        //  class Solution {
+        //  public:
+        //  double myPow(double x, int n) {
+        //  double ans = 1.0;
+        //   long long m = n; 
+        //  if (m < 0) {
+        //     m = -1 * m; // Make exponent positive before the loop
+        //  }
+        
+        //  while (m > 0) {
+        //     if (m % 2 == 1) { // Odd exponent
+        //         ans = ans * x;
+        //         m = m - 1;
+        //     } else { // Even exponent
+        //         x = x * x;
+        //         m = m / 2;
+        //     }
+        //   }
+        
+        //  if (n < 0) { 
+        //     ans = 1.0 / ans;
+        //  }
+        
+        //  return ans;
+        //  }
+        //   };
+
+        //  int main() {
+        //  Solution sol;
+    
+        //   double x;
+        //   int n;
+    
+        //    cout << "Enter base (x): ";
+        //   cin >> x;
+        //   cout << "Enter exponent (n): ";
+        //    cin >> n;
+    
+        //    double result = sol.myPow(x, n);
+        //  cout << x << "^" << n << " = " << result << endl;
+    
+        //    return 0;
+        //  }
+
+//using binary form of exponent(only count when 1)
+
+
+        //  class Solution{
+        //  public:
+        //    double myPow(double x,int n){
+        //   if(n==0)return 1.0;
+        //   if(x==0)return 0.0;
+        //  if(x==1)return 1.0;
+        //  if(x== -1 && n%2 ==0)return 1.0;
+        //  if(x== -1 && n%2 !=0)return -1.0;
+        //  long binaryForm = n;
+        //  if(n<0){
+        //     x = 1/x;
+        //     binaryForm = -binaryForm;
+        //  }
+        //  double ans =1;
+
+        //  while (binaryForm > 0) {
+        //  if (binaryForm % 2 == 1) {
+        //   ans *= x;
+        //  binaryForm -= 1; // Make binaryForm even so it can be halved next
+        //      } else {
+        //   x *= x;
+        //  binaryForm /= 2;
+        //  }
+        //    }
+
+        //  return ans;
+        //     }
+        //  };
+
+        //   int main() {
+        //   Solution sol;
+
+        //   double x;
+        //    int n;
+
+        //    cout << "Enter base (x): ";
+        //    cin >> x;
+        //      cout << "Enter exponent (n): ";
+        //       cin >> n;
+
+        //    double result = sol.myPow(x, n);
+        //   cout << x << "^" << n << " = " << result << endl;
+
+        //    return 0;
         //   }
