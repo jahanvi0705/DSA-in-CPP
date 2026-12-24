@@ -922,3 +922,86 @@ using namespace std;
 
         //   return 0;
         //   }
+
+//container with most water
+
+ //brute force approach
+
+        //    class solution{
+        //  public:
+        //  int maxArea(vector<int>height){
+        //         int max_water = 0;
+
+        //         for(int i =0; i<height.size(); i++){
+        //                 for(int j = i+1 ;j < height.size(); j++){
+        //                         int w = j-1;
+        //                         int ht =min(height[i],height[j]);
+        //                         int currWater = w*ht;
+
+        //                         max_water = max(max_water,currWater);
+        //                 }
+        //         }
+        //         return max_water;
+
+        //   }
+        //  };
+
+        //    int main() {
+        //     solution sol;
+
+        //    int n;
+        //   cout << "Enter number of vertical lines: ";
+        //  cin >> n;
+
+        //    vector<int> height(n);
+        //   cout << "Enter heights: ";
+        //     for (int i = 0; i < n; i++) {
+        //   cin >> height[i];
+        //    }
+
+        //   int result = sol.maxArea(height);
+        //     cout << "Maximum Water Area: " << result << endl;
+
+        //     return 0;
+        //    }
+
+//optimal method( 2 pointer approach)
+
+        //     class solution{
+        //  public:
+        //  int maxArea(vector<int>&height){
+        //         int maxWater =0;
+        //         int lp =0;
+        //         int rp = height.size()-1;
+
+        //         while(lp<rp){
+        //                 int w = rp - lp ;
+        //                 int ht = min(height[rp],height[lp]);
+        //                 int currentWater = w*ht;
+
+        //                 maxWater = max(currentWater,maxWater);
+        //                 height[lp]<height[rp] ? lp++ : rp--;
+        //         }
+        //         return maxWater;
+
+        //       }
+        //   };
+
+        //     int main() {
+        //      Solution sol;
+
+        //       int n;
+        //         cout << "Enter number of vertical lines: ";
+        //      cin >> n;
+
+        //    vector<int> height(n);
+        //      cout << "Enter heights: ";
+        //    for (int i = 0; i < n; i++) {
+        //      cin >> height[i];
+        //     }
+
+        //       int result = sol.maxArea(height);
+        //   cout << "Maximum Water Area: " << result << endl;
+
+        //    return 0;
+        //  }
