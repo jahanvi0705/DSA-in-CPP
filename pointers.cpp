@@ -4,7 +4,7 @@ using namespace std;
 
 //basics of pointer
 
-int main(){
+// int main(){
 
 //memory address
 
@@ -44,6 +44,16 @@ int main(){
 // cout<<ptr<<endl; //0
 
 
- return 0;
-}
 
+//  return 0;
+// }
+
+void changeA(int a){
+    a=20;
+}            //pass by value(this will not change the actual value inside the fnx)
+int main(){
+    int a = 10;
+    changeA(a);
+    cout<<"inside main fnx: "<<a<<endl;
+    return 0;
+}
