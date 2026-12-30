@@ -48,12 +48,124 @@ using namespace std;
 //  return 0;
 // }
 
-void changeA(int a){
-    a=20;
-}            //pass by value(this will not change the actual value inside the fnx)
-int main(){
-    int a = 10;
-    changeA(a);
-    cout<<"inside main fnx: "<<a<<endl;
-    return 0;
-}
+// void changeA(int a){
+//     a=20;
+// }            //pass by value(this will not change the actual value inside the fnx)
+// int main(){
+//     int a = 10;
+//     changeA(a);
+//     cout<<"inside main fnx: "<<a<<endl;
+//     return 0;
+// }                       //output: 10
+
+// void changeA(int* ptr){
+//     *ptr=20;
+// }            //pass by reference(pointer)
+// int main(){
+//     int a = 10;
+//     changeA(&a);
+//     cout<<"inside main fnx: "<<a<<endl;
+//     return 0;
+// }                 //output: 20
+
+// void changeA(int &b){
+//     b=20;
+// }                //pass by reference( using alias)
+// int main(){
+//     int a= 10;
+//     changeA(a);
+//     cout<<"inside main fnx: "<<a<<endl;
+//     return 0;
+// }                     //output: 20
+
+//array pointers
+ 
+// int main(){
+//     int arr[]={1,2,3,4,5};
+//     cout<<arr<<endl; //pointer output will be memory address
+//     cout<<*arr<<endl; //passes value
+//     return 0;
+// }
+
+// int main(){
+//     int arr[]={1,2,3,4,5};
+    
+//     int a= 15;
+//     arr = &a; //this will give error(array pointer is a constant pointer which can not be changed throughout the program)
+//     return 0;
+// }
+
+//pointer arithmetic
+
+//increment/decrement
+// int main(){
+//     int arr[]={1,2,3,4,5};
+//     int a = 10;
+//     int* ptr = &a;
+//     cout<<ptr<<endl;
+//     ptr++;      //+4 (integers)
+//     cout<<ptr<<endl;
+//     return 0;
+// }
+
+
+// int main(){
+//     int arr[]={1,2,3,4,5};
+//     int a = 10;
+//     int* ptr = &a;
+//     cout<<ptr<<endl;
+//     ptr--;      //-4 (integers)
+//     cout<<ptr<<endl;
+//     return 0;
+// }
+
+
+// //add/subtract number from pointer
+// int main(){
+//     int arr[]={1,2,3,4,5};
+//     int a = 10;
+//     int* ptr = &a;
+//     cout<<ptr<<endl;
+//     ptr = ptr+2; //2 int = 8 bytes
+//     cout<<ptr<<endl; //+8
+
+//      cout<<ptr<<endl;
+//     ptr = ptr-3; //3 int = 12 bytes
+//     cout<<ptr<<endl; //-12
+// }
+
+//the above code can also be written using array(array has contigious memory location)
+// int main(){
+//     int arr[]={1,2,3,4,5};
+//     cout<<*arr<<endl;     //1
+//     cout<<*(arr+1)<<endl; //2
+//     cout<<*(arr+2)<<endl; //3
+//     cout<<*(arr+3)<<endl; //4
+//     cout<<*(arr+4)<<endl; //5
+//      return 0;
+// }
+
+// //subtract ptr
+
+// int main(){
+//     int arr[]={1,2,3,4,5};
+//     int* ptr2;
+//     int* ptr1 = ptr2 + 2;
+//     cout<<ptr1-ptr2<<endl;
+//     return 0;              //2
+// }
+
+// //comparing two pointers
+// int main(){
+//     int arr[]={1,2,3,4,5};
+//     int* ptr1;
+//     int* ptr2;
+
+//     cout<< ptr1<<endl;
+//     cout<< ptr2<<endl;
+//     cout<<(ptr1<ptr2)<<endl; //1
+//     cout<<(ptr1>ptr2)<<endl; //0
+//     cout<<(ptr1==ptr2)<<endl; //0
+//     return 0;
+// }
+
